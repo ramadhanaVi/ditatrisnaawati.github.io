@@ -1,0 +1,14 @@
+baseURL = "https://localhost"
+languageCode = "en-us"
+title = "Portofolio DM"
+theme = "stack"
+
+[menu]
+  [[menu.main]]
+    name = "Case Studies"
+    url = "/case-study/"
+    weight = 10
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 20
